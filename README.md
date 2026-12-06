@@ -4,9 +4,9 @@
 
 # Riya Noushad
 
-### Computer Science Student · AI / ML · Generative AI · Software Development
+### Software Development · Artificial Intelligence · Machine Learning · Generative AI
 
-I build practical software, experiment with intelligent models, and enjoy understanding how things work under the hood.
+I'm interested in building well-designed software—from web applications and backend systems to AI-powered tools. I enjoy the full development process: understanding a problem, designing a solution, implementing it, and improving it.
 
 
 </div>
@@ -16,9 +16,10 @@ I build practical software, experiment with intelligent models, and enjoy unders
 ## About
 
 - 🎓 Computer Science student at **Manipal Institute of Technology**
-- 🤖 Interested in **Artificial Intelligence, Machine Learning, and Generative AI**
-- 🧩 Enjoy working across model development, backend systems, and application security.
-- 🌱 Currently strengthening my foundations in deep learning and building end-to-end projects.
+- 💻 Interested in **software development**, including application design, backend engineering, and building reliable systems.
+- 🤖 Also exploring **Artificial Intelligence, Machine Learning, and Generative AI** and how they can make software more useful.
+- 🧩 Enjoy working across the stack—from frontend and APIs to databases, model development, and application security.
+- 🌱 Always learning through hands-on projects and end-to-end implementation.
 - 💡 Persistent problem-solver who likes turning concepts into working implementations.
 
 ## Tech stack
