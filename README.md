@@ -69,12 +69,12 @@ A privacy-focused browser security project exploring prompt-injection-resistant 
 </td>
 <td width="50%" valign="top">
 
-### 🏛️ MuseSafe
-**IoT Artifact Preservation**
+### 🍽️ Savoré
+**Restaurant Ordering & Management Platform**
 
-An IoT-based museum display protection system designed to monitor temperature and humidity, detect tampering, and trigger alerts through a connected dashboard.
+A full-stack restaurant web application with customer-facing menu browsing and ordering, backed by server-side APIs and an Oracle database for managing menu items, orders, and related records.
 
-*ESP32 · DHT22 · Sensors · Blynk · IoT*
+*HTML · CSS · JavaScript · Node.js · Express · Oracle Database*
 
 </td>
 </tr>
