@@ -15,12 +15,12 @@ I'm interested in building well-designed software—from web applications and ba
 
 ## About
 
-- 🎓 Computer Science student at **Manipal Institute of Technology**
-- 💻 Interested in **software development**, including application design, backend engineering, and building reliable systems.
-- 🤖 Also exploring **Artificial Intelligence, Machine Learning, and Generative AI** and how they can make software more useful.
-- 🧩 Enjoy working across the stack—from frontend and APIs to databases, model development, and application security.
-- 🌱 Always learning through hands-on projects and end-to-end implementation.
-- 💡 Persistent problem-solver who likes turning concepts into working implementations.
+- Computer Science student at **Manipal Institute of Technology**
+- Interested in **software development**, including application design, backend engineering, and building reliable systems.
+- Also exploring **Artificial Intelligence, Machine Learning, and Generative AI** and how they can make software more useful.
+- Enjoy working across the stack—from frontend and APIs to databases, model development, and application security.
+- Always learning through hands-on projects and end-to-end implementation.
+- Persistent problem-solver who likes turning concepts into working implementations.
 
 ## Tech stack
 
@@ -59,7 +59,7 @@ I'm interested in building well-designed software—from web applications and ba
 <tr>
 <td width="50%" valign="top">
 
-### 🛡️ Cerberus
+### Cerberus
 **Secure Agentic Browsing & Autofill**
 
 A privacy-focused browser security project exploring prompt-injection-resistant autofill, credential protection, threat detection, and secure communication between an extension and a local backend.
@@ -69,7 +69,7 @@ A privacy-focused browser security project exploring prompt-injection-resistant 
 </td>
 <td width="50%" valign="top">
 
-### 🍽️ Savoré
+### Savoré
 **Restaurant Ordering & Management Platform**
 
 A full-stack restaurant web application with customer-facing menu browsing and ordering, backed by server-side APIs and an Oracle database for managing menu items, orders, and related records.
@@ -81,7 +81,7 @@ A full-stack restaurant web application with customer-facing menu browsing and o
 <tr>
 <td width="50%" valign="top">
 
-### 🌐 English–French Neural Machine Translation
+### English–French Neural Machine Translation
 
 A comparative study of a Transformer trained from scratch, fine-tuned mT5, and prompted LLaMA and Gemma models.
 
@@ -92,7 +92,7 @@ A comparative study of a Transformer trained from scratch, fine-tuned mT5, and p
 </td>
 <td width="50%" valign="top">
 
-### 🧠 Autoregressive Text Generation
+### Autoregressive Text Generation
 
 Implemented and compared Simple RNN, Bidirectional RNN, LSTM, and GRU models for next-word prediction and text generation.
 
