@@ -51,7 +51,6 @@ I'm interested in building well-designed software—from web applications and ba
 **Security & IoT**
 
 ![Cryptography](https://img.shields.io/badge/Cryptography-555555?style=flat-square)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
 
 ## Selected projects
 
