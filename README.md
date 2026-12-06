@@ -1,4 +1,4 @@
-<!-- Profile README for github.com/riyanoushad -->
+<!-- Profile README for https://github.com/riyanoushad -->
 
 <div align="center">
 
@@ -6,24 +6,21 @@
 
 ### Computer Science Student · AI / ML · Generative AI · Software Development
 
-I enjoy turning complex ideas into practical software — from intelligent applications to secure systems.
+I build practical software, experiment with intelligent models, and enjoy understanding how things work under the hood.
 
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-riyanoushad-181717?style=for-the-badge&logo=github)](https://github.com/riyanoushad)
-[![Profile Views](https://komarev.com/ghpvc/?username=riyanoushad&style=for-the-badge&color=6C63FF)](https://github.com/riyanoushad)
+[![GitHub](https://img.shields.io/badge/GitHub-riyanoushad-181717?style=flat-square&logo=github)](https://github.com/riyanoushad)
 
 </div>
 
 ---
 
-## About me
+## About
 
 - 🎓 Computer Science student at **Manipal Institute of Technology**
-- 🤖 Interested in **Artificial Intelligence, Machine Learning and Generative AI**
-- 🛠️ I like building end-to-end projects that connect software, data and real-world problems.
-- 🌱 Currently strengthening my foundations in deep learning, model development and software engineering.
-- 💡 I value curiosity, persistence and understanding how things work under the hood.
+- 🤖 Interested in **Artificial Intelligence, Machine Learning, and Generative AI**
+- 🧩 Enjoy working across model development, backend systems, and application security.
+- 🌱 Currently strengthening my foundations in deep learning and building end-to-end projects.
+- 💡 Persistent problem-solver who likes turning concepts into working implementations.
 
 ## Tech stack
 
@@ -35,7 +32,7 @@ I enjoy turning complex ideas into practical software — from intelligent appli
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-**AI / Machine Learning**
+**AI & Machine Learning**
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
@@ -46,38 +43,72 @@ I enjoy turning complex ideas into practical software — from intelligent appli
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle_DB-F80000?style=flat-square&logo=oracle&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-## Selected work
+**Security & IoT**
 
-### 🛡️ Cerberus — Secure Agentic Browsing
-A privacy-focused browser security project exploring prompt-injection-resistant autofill, credential protection, threat detection and secure communication between an extension and a local backend.
+![Cryptography](https://img.shields.io/badge/Cryptography-555555?style=flat-square)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
 
-**Focus:** Browser security · Prompt injection · Python · FastAPI · Chrome Extensions · AES-GCM
+## Selected projects
 
-### 🏛️ MuseSafe — Smart Artifact Preservation
-An IoT-based museum display protection system designed to monitor temperature and humidity, detect tampering and trigger alerts through a connected dashboard.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Focus:** IoT · ESP32 · DHT22 · Sensors · Blynk · Environmental monitoring
+### 🛡️ Cerberus
+**Secure Agentic Browsing & Autofill**
+
+A privacy-focused browser security project exploring prompt-injection-resistant autofill, credential protection, threat detection, and secure communication between an extension and a local backend.
+
+*Python · FastAPI · Chrome Extensions · LLMs · AES-GCM*
+
+</td>
+<td width="50%" valign="top">
+
+### 🏛️ MuseSafe
+**IoT Artifact Preservation**
+
+An IoT-based museum display protection system designed to monitor temperature and humidity, detect tampering, and trigger alerts through a connected dashboard.
+
+*ESP32 · DHT22 · Sensors · Blynk · IoT*
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 🌐 English–French Neural Machine Translation
-An experimental comparison of neural and generative language models for English-to-French translation, including Transformer-based approaches and model evaluation.
 
-[View repository →](https://github.com/riyanoushad/fgai-assignment3-english-french-translation)
+A comparative study of a Transformer trained from scratch, fine-tuned mT5, and prompted LLaMA and Gemma models.
 
-### 🧠 Deep Learning Experiments
-Hands-on work with model training, evaluation and experimentation as part of my Foundations of Generative AI coursework.
+[Explore the repository →](https://github.com/riyanoushad/fgai-assignment3-english-french-translation)
 
-[View repository →](https://github.com/riyanoushad/FGAI-IA-2)
+*Transformers · mT5 · LLaMA · Gemma · BLEU · chrF*
 
-## GitHub at a glance
+</td>
+<td width="50%" valign="top">
+
+### 🧠 Autoregressive Text Generation
+
+Implemented and compared Simple RNN, Bidirectional RNN, LSTM, and GRU models for next-word prediction and text generation.
+
+[Explore the repository →](https://github.com/riyanoushad/FGAI-IA-2)
+
+*PyTorch · RNN · LSTM · GRU · Model Evaluation*
+
+</td>
+</tr>
+</table>
+
+## GitHub activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=riyanoushad&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&include_all_commits=true" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=riyanoushad&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=riyanoushad&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
 
 <img width="70%" src="https://streak-stats.demolab.com?user=riyanoushad&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
@@ -88,8 +119,6 @@ Hands-on work with model training, evaluation and experimentation as part of my 
 
 <div align="center">
 
-### Thanks for stopping by!
-
-*Always learning. Always building.*
+*Curious by default. Persistent by nature. Always building.*
 
 </div>
