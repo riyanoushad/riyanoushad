@@ -2,13 +2,12 @@
 
 <div align="center">
 
-# Hi, I'm Riya 👋
+# Riya Noushad
 
 ### Computer Science Student · AI / ML · Generative AI · Software Development
 
 I build practical software, experiment with intelligent models, and enjoy understanding how things work under the hood.
 
-[![GitHub](https://img.shields.io/badge/GitHub-riyanoushad-181717?style=flat-square&logo=github)](https://github.com/riyanoushad)
 
 </div>
 
